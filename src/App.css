@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Remove all conflicting background styles from App.css */
+/* The background is now handled in index.css */
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Background is handled in index.css */
+}
+
+/* Hide Google Translate elements */
+.goog-te-banner-frame,
+.goog-te-menu-frame,
+.goog-te-balloon-frame {
+  display: none !important;
+}
+
+.goog-te-gadget {
+  display: none !important;
+}
+
+/* Custom language switcher styles */
+.fixed.top-4.right-4 {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+}
+
+/* Ensure translated content doesn't affect layout */
+translated-loc {
+  font-family: inherit !important;
+}
+
+/* Hide the Google Translate element container */
+#google_translate_element {
+  display: none !important;
+}
+
+/* Hide the Google Translate select element */
+.goog-te-combo {
+  display: none !important;
+}

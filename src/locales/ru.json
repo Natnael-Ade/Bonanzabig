@@ -1,0 +1,161 @@
+{
+  "app": {
+    "title": "Bonanza",
+    "clientPortal": "Клиентский портал"
+  },
+  "navigation": {
+    "home": "Главная",
+    "order": "Заказы",
+    "products": "Продукты",
+    "support": "Поддержка",
+    "profile": "Профиль"
+  },
+  "auth": {
+    "welcome": "Добро пожаловать",
+    "register": "Регистрация",
+    "login": "Вход",
+    "fullName": "Полное имя",
+    "username": "Имя пользователя",
+    "email": "Электронная почта",
+    "password": "Пароль",
+    "continueToInvitation": "Продолжить приглашение",
+    "invitationCode": "Код приглашения",
+    "verifyAndCreateAccount": "Проверить и создать аккаунт",
+    "backToRegistration": "Назад к регистрации",
+    "loginFailed": "Ошибка входа",
+    "loggedOut": "Вы вышли из системы",
+    "invalidCode": "Неверный код приглашения. Пожалуйста, свяжитесь с администратором.",
+    "expiredCode": "Срок действия этого кода приглашения истек.",
+    "codeLimitReached": "Этот код приглашения достиг максимального количества использований.",
+    "emailAlreadyRegistered": "Этот адрес электронной почты уже зарегистрирован. Пожалуйста, войдите в систему.",
+    "successAccountCreated": "Аккаунт успешно создан! Теперь вы можете войти в систему.",
+    "successLoggedIn": "Успешный вход в систему!"
+  },
+  "profile": {
+    "title": "Профиль",
+    "userId": "ID: {id}",
+    "requestWithdrawal": "Запрос на вывод",
+    "rechargeAccount": "Пополнить счет",
+    "logout": "Выйти"
+  },
+  "dashboard": {
+    "welcomeBack": "С возвращением!",
+    "currentBalance": "Текущий баланс",
+    "pendingWithdrawals": "Ожидающие выводы",
+    "pendingRecharges": "Ожидающие пополнения",
+    "activeOrders": "Активные заказы",
+    "availableForWithdrawals": "Доступно для вывода средств и заказов",
+    "user": "Пользователь",
+    "balanceUpdated": "Баланс обновлен!",
+    "balanceAdded": "{amount} было добавлено на ваш баланс",
+    "balanceWithdrawn": "{amount} было выведено с вашего баланса",
+    "rechargeApproved": "Пополнение одобрено!",
+    "rechargeApprovedDesc": "Ваше пополнение на {amount} было одобрено",
+    "rechargeRejected": "Пополнение отклонено",
+    "rechargeRejectedDesc": "Ваше пополнение на {amount} было отклонено",
+    "withdrawalApproved": "Вывод средств одобрен!",
+    "withdrawalApprovedDesc": "Ваш вывод средств на {amount} был одобрен",
+    "withdrawalRejected": "Вывод средств отклонен",
+    "withdrawalRejectedDesc": "Ваш вывод средств на {amount} был отклонен"
+  },
+  "recharge": {
+    "title": "Пополнить счет",
+    "description": "Введите сумму, которую вы хотите пополнить на ваш счет.",
+    "amount": "Сумма ($)",
+    "submitRequest": "Отправить запрос на пополнение",
+    "success": "Успех",
+    "successMessage": "Запрос на пополнение успешно отправлен!",
+    "invalidAmount": "Неверная сумма",
+    "invalidAmountMessage": "Пожалуйста, введите действительную сумму"
+  },
+  "withdrawal": {
+    "title": "Запрос на вывод средств",
+    "description": "Введите сумму, которую вы хотите вывести со своего счета.",
+    "amount": "Сумма ($)",
+    "submitRequest": "Отправить запрос на вывод средств",
+    "success": "Успех",
+    "successMessage": "Запрос на вывод средств успешно отправлен!",
+    "insufficientBalance": "Недостаточно средств",
+    "insufficientBalanceMessage": "У вас недостаточно средств для этого вывода"
+  },
+  "customerService": {
+    "title": "Служба поддержки",
+    "description": "Свяжитесь с нашей службой поддержки",
+    "contactSupport": "Связаться с поддержкой",
+    "telegramMessage": "Нажмите на иконку Telegram ниже, чтобы связаться с нашей службой поддержки",
+    "supportHours": "Часы работы поддержки",
+    "hours": {
+      "weekdays": "Понедельник - Пятница: 9:00 - 18:00",
+      "saturday": "Суббота: 10:00 - 16:00",
+      "sunday": "Воскресенье: Закрыто"
+    }
+  },
+  "electricity": {
+    "title": "Электротовары",
+    "description": "Просмотрите наш каталог продукции",
+    "productTypes": {
+      "ledLightBulb": "Светодиодная лампочка",
+      "smartPlug": "Умная розетка",
+      "extensionCable": "Удлинитель",
+      "powerStrip": "Блок питания",
+      "usbCharger": "Зарядное устройство USB",
+      "solarPanel": "Солнечная панель",
+      "batteryPack": "Аккумулятор",
+      "circuitBreaker": "Автоматический выключатель",
+      "lightSwitch": "Выключатель света",
+      "motionSensor": "Датчик движения",
+      "timerSwitch": "Таймер",
+      "voltageRegulator": "Регулятор напряжения",
+      "powerAdapter": "Адаптер питания",
+      "ledStrip": "Светодиодная лента",
+      "dimmerSwitch": "Диммер",
+      "outletSocket": "Розетка",
+      "cableOrganizer": "Органайзер для кабелей",
+      "surgeProtector": "Защита от скачков напряжения",
+      "nightLight": "Ночник",
+      "flashlight": "Фонарик"
+    },
+    "orderProduct": "Заказать продукт",
+    "placeOrder": "Разместить заказ"
+  },
+  "orders": {
+    "title": "Заказы",
+    "description": "Просмотрите историю заказов и отследите выполнение",
+    "orderHistory": "История заказов",
+    "completionStatus": "Статус выполнения",
+    "orderNumber": "Заказ #{id}",
+    "customerName": "{name}",
+    "date": "{date}",
+    "status": {
+      "pending": "В ожидании",
+      "processing": "Обработка",
+      "completed": "Завершено"
+    }
+  },
+  "orderCompletion": {
+    "title": "Выполнение заказа",
+    "description": "Отслеживайте прогресс выполнения заказа и заработок",
+    "status": "Статус заказа",
+    "numberOfOrders": "Количество заказов",
+    "orderAmount": "Сумма заказа",
+    "balance": "Баланс",
+    "commission": "Комиссия",
+    "unfinished": "Не завершено",
+    "finished": "Завершено",
+    "recharge": "Пополнить",
+    "makeMoney": "Заработать"
+  },
+  "orderCompletionStatus": {
+    "title": "Статус выполнения заказа"
+  },
+  "errors": {
+    "error": "Ошибка",
+    "failedToLoadDashboard": "Не удалось загрузить данные панели управления",
+    "failedToLoadOrders": "Не удалось загрузить данные заказа. Пожалуйста, попробуйте позже."
+  },
+  "buttons": {
+    "retry": "Повторить",
+    "request": "Запрос",
+    "submit": "Отправить"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "app": {
+    "title": "Bonanza",
+    "clientPortal": "Client Portal"
+  },
+  "navigation": {
+    "home": "Home",
+    "order": "Order",
+    "products": "Products",
+    "support": "Support",
+    "profile": "Profile"
+  },
+  "auth": {
+    "welcome": "Welcome",
+    "register": "Register",
+    "login": "Login",
+    "fullName": "Full Name",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "continueToInvitation": "Continue to Invitation",
+    "invitationCode": "Invitation Code",
+    "verifyAndCreateAccount": "Verify & Create Account",
+    "backToRegistration": "Back to Registration",
+    "loginFailed": "Login Failed",
+    "loggedOut": "You have been logged out",
+    "invalidCode": "Invalid invitation code. Please contact the administrator.",
+    "expiredCode": "This invitation code has expired.",
+    "codeLimitReached": "This invitation code has reached maximum uses.",
+    "emailAlreadyRegistered": "This email is already registered. Please login instead.",
+    "successAccountCreated": "Account created successfully! You can now login.",
+    "successLoggedIn": "Logged in successfully!"
+  },
+  "profile": {
+    "title": "Profile",
+    "userId": "ID: {id}",
+    "requestWithdrawal": "Request Withdrawal",
+    "rechargeAccount": "Recharge Account",
+    "logout": "Logout"
+  },
+  "dashboard": {
+    "welcomeBack": "Welcome Back!",
+    "currentBalance": "Current Balance",
+    "pendingWithdrawals": "Pending Withdrawals",
+    "pendingRecharges": "Pending Recharges",
+    "activeOrders": "Active Orders",
+    "availableForWithdrawals": "Available for withdrawals and orders",
+    "user": "User",
+    "balanceUpdated": "Balance Updated!",
+    "balanceAdded": "{amount} has been added to your balance",
+    "balanceWithdrawn": "{amount} has been withdrawn from your balance",
+    "rechargeApproved": "Recharge Approved!",
+    "rechargeApprovedDesc": "Your recharge of {amount} has been approved",
+    "rechargeRejected": "Recharge Rejected",
+    "rechargeRejectedDesc": "Your recharge of {amount} was rejected",
+    "withdrawalApproved": "Withdrawal Approved!",
+    "withdrawalApprovedDesc": "Your withdrawal of {amount} has been approved",
+    "withdrawalRejected": "Withdrawal Rejected",
+    "withdrawalRejectedDesc": "Your withdrawal of {amount} was rejected"
+  },
+  "recharge": {
+    "title": "Recharge Account",
+    "description": "Enter the amount you want to recharge to your account.",
+    "amount": "Amount ($)",
+    "submitRequest": "Submit Recharge Request",
+    "success": "Success",
+    "successMessage": "Recharge request submitted successfully!",
+    "invalidAmount": "Invalid Amount",
+    "invalidAmountMessage": "Please enter a valid amount"
+  },
+  "withdrawal": {
+    "title": "Withdrawal Request",
+    "description": "Enter the amount you want to withdraw from your account.",
+    "amount": "Amount ($)",
+    "submitRequest": "Submit Withdrawal Request",
+    "success": "Success",
+    "successMessage": "Withdrawal request submitted successfully!",
+    "insufficientBalance": "Insufficient Balance",
+    "insufficientBalanceMessage": "You do not have enough balance for this withdrawal"
+  },
+  "customerService": {
+    "title": "Customer Service",
+    "description": "Get in touch with our support team",
+    "contactSupport": "Contact Support",
+    "telegramMessage": "Click the Telegram icon below to connect with our support team",
+    "supportHours": "Support Hours",
+    "hours": {
+      "weekdays": "Monday - Friday: 9:00 AM - 6:00 PM",
+      "saturday": "Saturday: 10:00 AM - 4:00 PM",
+      "sunday": "Sunday: Closed"
+    }
+  },
+  "electricity": {
+    "title": "Electricity Products",
+    "description": "Browse our product catalog",
+    "productTypes": {
+      "ledLightBulb": "LED Light Bulb",
+      "smartPlug": "Smart Plug",
+      "extensionCable": "Extension Cable",
+      "powerStrip": "Power Strip",
+      "usbCharger": "USB Charger",
+      "solarPanel": "Solar Panel",
+      "batteryPack": "Battery Pack",
+      "circuitBreaker": "Circuit Breaker",
+      "lightSwitch": "Light Switch",
+      "motionSensor": "Motion Sensor",
+      "timerSwitch": "Timer Switch",
+      "voltageRegulator": "Voltage Regulator",
+      "powerAdapter": "Power Adapter",
+      "ledStrip": "LED Strip",
+      "dimmerSwitch": "Dimmer Switch",
+      "outletSocket": "Outlet Socket",
+      "cableOrganizer": "Cable Organizer",
+      "surgeProtector": "Surge Protector",
+      "nightLight": "Night Light",
+      "flashlight": "Flashlight"
+    },
+    "orderProduct": "Order Product",
+    "placeOrder": "Place Order"
+  },
+  "orders": {
+    "title": "Orders",
+    "description": "View your order history and track completion",
+    "orderHistory": "Order History",
+    "completionStatus": "Completion Status",
+    "orderNumber": "Order #{id}",
+    "customerName": "{name}",
+    "date": "{date}",
+    "status": {
+      "pending": "Pending",
+      "processing": "Processing",
+      "completed": "Completed"
+    }
+  },
+  "orderCompletion": {
+    "title": "Order Completion",
+    "description": "Track your order progress and earnings",
+    "status": "Order Status",
+    "numberOfOrders": "Number of Orders",
+    "orderAmount": "Order Amount",
+    "balance": "Balance",
+    "commission": "Commission",
+    "unfinished": "Unfinished",
+    "finished": "Finished",
+    "recharge": "Recharge",
+    "makeMoney": "Make Money"
+  },
+  "orderCompletionStatus": {
+    "title": "Order Completion Status"
+  },
+  "errors": {
+    "error": "Error",
+    "failedToLoadDashboard": "Failed to load dashboard data",
+    "failedToLoadOrders": "Failed to load order data. Please try again later."
+  },
+  "buttons": {
+    "retry": "Retry",
+    "request": "Request",
+    "submit": "Submit"
+  }
+}
