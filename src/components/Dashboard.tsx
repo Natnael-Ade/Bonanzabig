@@ -4,6 +4,8 @@ import OrderPage from './pages/OrderPage';
 import CustomerServicePage from './pages/CustomerServicePage';
 import ElectricityPage from './pages/ElectricityPage';
 import ProfilePage from './pages/ProfilePage';
+import WhiteboardPage from './pages/WhiteboardPage';
+import HandwritingAnimationDemo from './HandwritingAnimationDemo';
 import { supabase } from '../App';
 
 interface DashboardProps {
@@ -40,6 +42,8 @@ export default function Dashboard({ activePage, user, onLogout }: DashboardProps
       {activePage === 'customer-service' && <CustomerServicePage />}
       {activePage === 'electricity' && <ElectricityPage user={user} />}
       {activePage === 'profile' && <ProfilePage user={user} userData={userData} onLogout={onLogout} />}
+      {activePage === 'whiteboard' && <WhiteboardPage />}
+      {activePage === 'demo' && <HandwritingAnimationDemo />}
     </div>
   );
 }
